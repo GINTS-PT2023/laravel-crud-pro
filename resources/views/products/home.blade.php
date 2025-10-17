@@ -19,7 +19,7 @@
                 </div>
                 <div>
                     <ul class="nav-btn" ><a href="/products">Products Table</a></ul>
-                    <ul class="nav-btn" ><a href="">Create Product</a></ul>
+                    <ul class="nav-btn" ><a href="{{ route('products.create') }}">Create Product</a></ul>
                 </div>
             
             </ul>
